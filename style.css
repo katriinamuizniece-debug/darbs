@@ -1,0 +1,222 @@
+/* BACKGROUND */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #ECDEEF;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+/* SEKCIJAS */
+section {
+    padding: 80px 20px;
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background-color: #D9BCDF;
+    transition: transform 0.3s ease;
+    will-change: transform;
+
+    padding: 10px 20px;
+}
+
+/* PATĪK */
+#patik {
+    scroll-margin-top: 120px;
+}
+
+/* NAVBAR */
+.nav-link {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2b124c !important;
+}
+
+.nav-link:hover {
+    color: #5a2a8a !important;
+}
+
+.nav-link:active,
+.nav-link:focus {
+    color: yellow !important;
+}
+
+/* VĀRDS */
+.nav-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #2b124c;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background: url("https://cdn.phototourl.com/member/2026-03-29-94c53697-a5fa-4f7b-aef8-075d49982f70.png") center/cover no-repeat;
+    color: white;
+
+    text-align: left;
+    padding-left: 80px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 6vw, 6rem);
+    font-weight: 800;
+}
+
+.hero-content p {
+    font-size: 1.8rem;
+}
+
+.hero-content h1,
+.hero-content p {
+    color: #fff6b8;
+}
+
+.hero-content .btn {
+    background-color: #fff6b8;
+    color: black;
+    border: none;
+}
+
+.hero-content .btn:hover {
+    background-color: #fff6b8;
+    color: black;
+}
+
+/* HOBIJI */
+#hobiji {
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* IKONAS */
+.bi {
+    color: #2b124c !important;
+    font-size: 80px;
+}
+
+/* CARDS */
+.card {
+    background-color: #fff6b8;
+    border: none;
+    font-family: "Poppins", sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card-title {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.card-body {
+    background-color: #fff6b8;
+}
+
+/* CARDS */
+.card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* PATĪK */
+.patik-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* KARUSELIS */
+.carousel,
+.carousel-inner,
+.carousel-item {
+    min-height: 60vh;
+    max-height: 80vh;
+}
+
+/* PIEDZĪVOJUMI */
+.piedzivojumi1 {
+    background: url("https://cdn.phototourl.com/free/2026-03-28-abcef8c0-8319-48b0-bd24-0ce5c6c22d1a.jpg") center/cover no-repeat;
+}
+
+.piedzivojumi2 {
+    background: url("https://cdn.phototourl.com/free/2026-03-28-f5a0177c-8660-43f1-bf8e-d9d243bbd626.jpg") center/cover no-repeat;
+}
+
+.piedzivojumi3 {
+    background: url("https://cdn.phototourl.com/free/2026-03-28-8eb35122-b083-4c73-9a93-d81aff5897b5.jpg") center/cover no-repeat;
+}
+
+/* MŪZIKA */
+.music1 { 
+    background: url("https://cdn.phototourl.com/member/2026-03-28-80666540-325e-410e-a1f0-6521be416a00.png") center/cover no-repeat; 
+}
+.music2 { 
+    background: url("https://cdn.phototourl.com/member/2026-03-28-f0f6c895-5756-4aba-ae52-572ba3799591.png") center/cover no-repeat; 
+}
+.music3 { 
+    background: url("https://i.ytimg.com/vi/LO71pC20BDI/hqdefault.jpg") center/cover no-repeat; 
+}
+.music4 { 
+    background: url("https://i.ytimg.com/vi/Pk_3u8sW4gQ/maxresdefault.jpg") center/cover no-repeat; 
+}
+.music5 { 
+    background: url("https://cdn.phototourl.com/member/2026-03-28-8d4e2cd9-6f94-471e-922b-6556da96e118.png") center/cover no-repeat; 
+}
+.music6 { 
+    background: url("https://cdn.phototourl.com/member/2026-03-28-b4506a3b-d020-4956-a037-70d343cd49a4.png") center/cover no-repeat; 
+}
+.music7 { 
+    background: url("https://cdn.phototourl.com/member/2026-03-28-49f794f4-5ee7-4ca9-ad91-6241754f7d1d.png") center/cover no-repeat; 
+}
+
+/* ĒDIENS */
+.food1 { 
+    background: url("https://cdn.phototourl.com/member/2026-03-28-52886585-9aaf-4671-8142-7ac5a9a17c25.png") center/cover no-repeat; 
+}
+.food2 { 
+    background: url("https://cdn.phototourl.com/free/2026-03-28-7b35e06d-a3bf-490e-ad1c-8e41a5dad414.png") center/cover no-repeat; 
+}
+.food3 { 
+    background: url("https://cdn.phototourl.com/free/2026-03-28-a6165b45-7826-4307-9cf0-1fe503816538.png") center/cover no-repeat; 
+}
+.food4 { 
+    background: url("https://cdn.phototourl.com/free/2026-03-28-62000b4f-831b-48bb-a636-f91a6bdb7dfb.png") center/cover no-repeat; 
+}
+
+/* KARUSELIS */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+
+/* FOOTERS */
+footer {
+    background: #D9BCDF;
+    color: #2b124c;
+    padding: 20px;
+    text-align: center;
+}
